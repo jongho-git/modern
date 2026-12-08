@@ -1,0 +1,252 @@
+{
+ "meta": {
+  "source": "legacy-start 원본",
+  "python": "3.10.22",
+  "django": "4.0.10",
+  "wagtail": "2.16.3"
+ },
+ "observed": {
+  "bread": {
+   "status": 200,
+   "texts": [
+    "Search results",
+    "You searched for “bread”",
+    "Bread",
+    "Bagel",
+    "Bread",
+    "Black bread",
+    "Blog post:",
+    "Bread and Circuses",
+    "Blog post:",
+    "The Great Icelandic Baking Show",
+    "Blog post:",
+    "The Joy of (Baking) Soda",
+    "Blog post:",
+    "The Greatest Thing Since Sliced Bread",
+    "Footer",
+    "jQuery (necessary for Bootstrap's JavaScript plugins)"
+   ],
+   "links": [
+    [
+     "Bagel",
+     "/breads/bagel/"
+    ],
+    [
+     "Black bread",
+     "/breads/black-bread/"
+    ],
+    [
+     "Bread and Circuses",
+     "/blog/bread-circuses/"
+    ],
+    [
+     "The Great Icelandic Baking Show",
+     "/blog/icelandic-baking/"
+    ],
+    [
+     "The Joy of (Baking) Soda",
+     "/blog/joy-baking-soda/"
+    ],
+    [
+     "The Greatest Thing Since Sliced Bread",
+     "/blog/sliced-bread/"
+    ]
+   ]
+  },
+  "Reykjavik": {
+   "status": 200,
+   "texts": [
+    "Search results",
+    "You searched for “Reykjavik”",
+    "Location:",
+    "Reykjavik",
+    "Footer",
+    "jQuery (necessary for Bootstrap's JavaScript plugins)"
+   ],
+   "links": [
+    [
+     "Reykjavik",
+     "/locations/reykjavik/"
+    ]
+   ]
+  },
+  "sourdough": {
+   "status": 200,
+   "texts": [
+    "Search results",
+    "You searched for “sourdough”",
+    "Blog post:",
+    "The Greatest Thing Since Sliced Bread",
+    "Footer",
+    "jQuery (necessary for Bootstrap's JavaScript plugins)"
+   ],
+   "links": [
+    [
+     "The Greatest Thing Since Sliced Bread",
+     "/blog/sliced-bread/"
+    ]
+   ]
+  },
+  "pie": {
+   "status": 200,
+   "texts": [
+    "Search results",
+    "You searched for “pie”",
+    "Location:",
+    "Hof",
+    "Location:",
+    "Reykjavik",
+    "Location:",
+    "Vik",
+    "Location:",
+    "Selfoss",
+    "Location:",
+    "Höfn",
+    "Location:",
+    "Akranes",
+    "Blog post:",
+    "The Greatest Thing Since Sliced Bread",
+    "Blog post:",
+    "Desserts with Benefits",
+    "Footer",
+    "jQuery (necessary for Bootstrap's JavaScript plugins)"
+   ],
+   "links": [
+    [
+     "Hof",
+     "/locations/new-york/"
+    ],
+    [
+     "Reykjavik",
+     "/locations/reykjavik/"
+    ],
+    [
+     "Vik",
+     "/locations/london/"
+    ],
+    [
+     "Selfoss",
+     "/locations/wellington/"
+    ],
+    [
+     "Höfn",
+     "/locations/hofn/"
+    ],
+    [
+     "Akranes",
+     "/locations/akranes/"
+    ],
+    [
+     "The Greatest Thing Since Sliced Bread",
+     "/blog/sliced-bread/"
+    ],
+    [
+     "Desserts with Benefits",
+     "/blog/desserts-benefits/"
+    ]
+   ]
+  },
+  "Iceland": {
+   "status": 200,
+   "texts": [
+    "Search results",
+    "You searched for “Iceland”",
+    "Location:",
+    "Hof",
+    "Location:",
+    "Reykjavik",
+    "Location:",
+    "Vik",
+    "Location:",
+    "Selfoss",
+    "Location:",
+    "Höfn",
+    "Location:",
+    "Akranes",
+    "Blog post:",
+    "The Great Icelandic Baking Show",
+    "Footer",
+    "jQuery (necessary for Bootstrap's JavaScript plugins)"
+   ],
+   "links": [
+    [
+     "Hof",
+     "/locations/new-york/"
+    ],
+    [
+     "Reykjavik",
+     "/locations/reykjavik/"
+    ],
+    [
+     "Vik",
+     "/locations/london/"
+    ],
+    [
+     "Selfoss",
+     "/locations/wellington/"
+    ],
+    [
+     "Höfn",
+     "/locations/hofn/"
+    ],
+    [
+     "Akranes",
+     "/locations/akranes/"
+    ],
+    [
+     "The Great Icelandic Baking Show",
+     "/blog/icelandic-baking/"
+    ]
+   ]
+  },
+  "zzzz-nothing": {
+   "status": 200,
+   "texts": [
+    "Search results",
+    "No results found",
+    "Footer",
+    "jQuery (necessary for Bootstrap's JavaScript plugins)"
+   ],
+   "links": []
+  },
+  "": {
+   "status": 200,
+   "texts": [
+    "Search results",
+    "You didn’t search for anything!",
+    "Footer",
+    "jQuery (necessary for Bootstrap's JavaScript plugins)"
+   ],
+   "links": []
+  },
+  "header form /search?q=bread": {
+   "status": 200,
+   "links": [
+    [
+     "Bagel",
+     "/breads/bagel/"
+    ],
+    [
+     "Black bread",
+     "/breads/black-bread/"
+    ],
+    [
+     "Bread and Circuses",
+     "/blog/bread-circuses/"
+    ],
+    [
+     "The Great Icelandic Baking Show",
+     "/blog/icelandic-baking/"
+    ],
+    [
+     "The Joy of (Baking) Soda",
+     "/blog/joy-baking-soda/"
+    ],
+    [
+     "The Greatest Thing Since Sliced Bread",
+     "/blog/sliced-bread/"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,216 @@
+{
+ "meta": {
+  "source": "legacy-start 원본",
+  "python": "3.10.22",
+  "django": "4.0.10",
+  "wagtail": "2.16.3"
+ },
+ "observed": {
+  "home_menu": [
+   [
+    "Breads",
+    "/breads/"
+   ],
+   [
+    "Locations",
+    "/locations/"
+   ],
+   [
+    "Blog",
+    "/blog/"
+   ],
+   [
+    "Gallery",
+    "/gallery/"
+   ],
+   [
+    "Contact Us",
+    "/contact-us/"
+   ],
+   [
+    "About",
+    "/about/"
+   ]
+  ],
+  "toggle": {
+   "label": "Toggle navigation",
+   "opens_menu": true
+  },
+  "pages": {
+   "/breads/": {
+    "status": 200,
+    "menu": [
+     [
+      "Breads",
+      "/breads/"
+     ],
+     [
+      "Locations",
+      "/locations/"
+     ],
+     [
+      "Blog",
+      "/blog/"
+     ],
+     [
+      "Gallery",
+      "/gallery/"
+     ],
+     [
+      "Contact Us",
+      "/contact-us/"
+     ],
+     [
+      "About",
+      "/about/"
+     ]
+    ]
+   },
+   "/locations/": {
+    "status": 200,
+    "menu": [
+     [
+      "Breads",
+      "/breads/"
+     ],
+     [
+      "Locations",
+      "/locations/"
+     ],
+     [
+      "Blog",
+      "/blog/"
+     ],
+     [
+      "Gallery",
+      "/gallery/"
+     ],
+     [
+      "Contact Us",
+      "/contact-us/"
+     ],
+     [
+      "About",
+      "/about/"
+     ]
+    ]
+   },
+   "/blog/": {
+    "status": 200,
+    "menu": [
+     [
+      "Breads",
+      "/breads/"
+     ],
+     [
+      "Locations",
+      "/locations/"
+     ],
+     [
+      "Blog",
+      "/blog/"
+     ],
+     [
+      "Gallery",
+      "/gallery/"
+     ],
+     [
+      "Contact Us",
+      "/contact-us/"
+     ],
+     [
+      "About",
+      "/about/"
+     ]
+    ]
+   },
+   "/gallery/": {
+    "status": 200,
+    "menu": [
+     [
+      "Breads",
+      "/breads/"
+     ],
+     [
+      "Locations",
+      "/locations/"
+     ],
+     [
+      "Blog",
+      "/blog/"
+     ],
+     [
+      "Gallery",
+      "/gallery/"
+     ],
+     [
+      "Contact Us",
+      "/contact-us/"
+     ],
+     [
+      "About",
+      "/about/"
+     ]
+    ]
+   },
+   "/contact-us/": {
+    "status": 200,
+    "menu": [
+     [
+      "Breads",
+      "/breads/"
+     ],
+     [
+      "Locations",
+      "/locations/"
+     ],
+     [
+      "Blog",
+      "/blog/"
+     ],
+     [
+      "Gallery",
+      "/gallery/"
+     ],
+     [
+      "Contact Us",
+      "/contact-us/"
+     ],
+     [
+      "About",
+      "/about/"
+     ]
+    ]
+   },
+   "/about/": {
+    "status": 200,
+    "menu": [
+     [
+      "Breads",
+      "/breads/"
+     ],
+     [
+      "Locations",
+      "/locations/"
+     ],
+     [
+      "Blog",
+      "/blog/"
+     ],
+     [
+      "Gallery",
+      "/gallery/"
+     ],
+     [
+      "Contact Us",
+      "/contact-us/"
+     ],
+     [
+      "About",
+      "/about/"
+     ]
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "source": "legacy-start 원본",
+  "python": "3.10.22",
+  "django": "4.0.10",
+  "wagtail": "2.16.3"
+ },
+ "observed": {
+  "mails": [
+   {
+    "subject": "Contact message from Wagtail Demo site",
+    "from": "you@example.com",
+    "to": [
+     "us@example.com"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "meta": {
+  "source": "legacy-start 원본",
+  "python": "3.10.22",
+  "django": "4.0.10",
+  "wagtail": "2.16.3"
+ },
+ "observed": {
+  "breads": [
+   {
+    "url": "/breads/bolani/",
+    "origin": "Afghanistan",
+    "type": "Flatbread"
+   },
+   {
+    "url": "/breads/black-bread/",
+    "origin": "Scandinavia",
+    "type": "Rye bread"
+   },
+   {
+    "url": "/breads/bhakri/",
+    "origin": "India Pakistan",
+    "type": "Unleavened Flatbread"
+   },
+   {
+    "url": "/breads/bazin/",
+    "origin": "Libya",
+    "type": "Unleavened bread"
+   },
+   {
+    "url": "/breads/bammy/",
+    "origin": "Jamaica",
+    "type": "Flatbread"
+   },
+   {
+    "url": "/breads/baguette-french-stick-french-bread/",
+    "origin": "France",
+    "type": "Yeast bread"
+   },
+   {
+    "url": "/breads/bagel/",
+    "origin": "Polish/Ashkenazi Jewish",
+    "type": "Yeast bread"
+   },
+   {
+    "url": "/breads/arepa/",
+    "origin": "South America (Northern)",
+    "type": "Cornbread"
+   },
+   {
+    "url": "/breads/appam-hoppers/",
+    "origin": "India (Kerala) Sri Lanka",
+    "type": "Varies widely"
+   },
+   {
+    "url": "/breads/anpan/",
+    "origin": "Japan",
+    "type": "Sweet bun"
+   },
+   {
+    "url": "/breads/anadama-bread/",
+    "origin": "United States (New England)",
+    "type": "Yeast bread"
+   }
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "meta": {
+  "source": "legacy-start 원본",
+  "python": "3.10.22",
+  "django": "4.0.10",
+  "wagtail": "2.16.3"
+ },
+ "observed": {
+  "before": 1,
+  "after": 2
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "meta": {
+  "source": "legacy-start 원본",
+  "python": "3.10.22",
+  "django": "4.0.10",
+  "wagtail": "2.16.3"
+ },
+ "observed": {
+  "page_count": 31,
+  "image_count": 37,
+  "pages": {
+   "/": {
+    "status": 200,
+    "title": "Welcome to the Wagtail Bakery!",
+    "images_shown": 14
+   },
+   "/breads/": {
+    "status": 200,
+    "title": "Breads",
+    "images_shown": 11
+   },
+   "/breads/anadama-bread/": {
+    "status": 200,
+    "title": "Anadama",
+    "images_shown": 2
+   },
+   "/breads/anpan/": {
+    "status": 200,
+    "title": "Anpan",
+    "images_shown": 2
+   },
+   "/breads/appam-hoppers/": {
+    "status": 200,
+    "title": "Appam",
+    "images_shown": 2
+   },
+   "/breads/arepa/": {
+    "status": 200,
+    "title": "Arepa",
+    "images_shown": 2
+   },
+   "/breads/bagel/": {
+    "status": 200,
+    "title": "Bagel",
+    "images_shown": 2
+   },
+   "/breads/baguette-french-stick-french-bread/": {
+    "status": 200,
+    "title": "Baguette",
+    "images_shown": 2
+   },
+   "/breads/bammy/": {
+    "status": 200,
+    "title": "Bammy",
+    "images_shown": 2
+   },
+   "/breads/bazin/": {
+    "status": 200,
+    "title": "Bazin",
+    "images_shown": 2
+   },
+   "/breads/bhakri/": {
+    "status": 200,
+    "title": "Bhakri",
+    "images_shown": 2
+   },
+   "/breads/black-bread/": {
+    "status": 200,
+    "title": "Black bread",
+    "images_shown": 2
+   },
+   "/breads/bolani/": {
+    "status": 200,
+    "title": "Bolani",
+    "images_shown": 2
+   },
+   "/locations/": {
+    "status": 200,
+    "title": "Locations",
+    "images_shown": 6
+   },
+   "/locations/new-york/": {
+    "status": 200,
+    "title": "Hof",
+    "images_shown": 0
+   },
+   "/locations/reykjavik/": {
+    "status": 200,
+    "title": "Reykjavik",
+    "images_shown": 0
+   },
+   "/locations/london/": {
+    "status": 200,
+    "title": "Vik",
+    "images_shown": 0
+   },
+   "/locations/wellington/": {
+    "status": 200,
+    "title": "Selfoss",
+    "images_shown": 0
+   },
+   "/locations/hofn/": {
+    "status": 200,
+    "title": "Höfn",
+    "images_shown": 0
+   },
+   "/locations/akranes/": {
+    "status": 200,
+    "title": "Akranes",
+    "images_shown": 0
+   },
+   "/blog/": {
+    "status": 200,
+    "title": "Blog",
+    "images_shown": 6
+   },
+   "/blog/wild-yeast/": {
+    "status": 200,
+    "title": "Tracking Wild Yeast",
+    "images_shown": 2
+   },
+   "/blog/bread-circuses/": {
+    "status": 200,
+    "title": "Bread and Circuses",
+    "images_shown": 3
+   },
+   "/blog/icelandic-baking/": {
+    "status": 200,
+    "title": "The Great Icelandic Baking Show",
+    "images_shown": 3
+   },
+   "/blog/joy-baking-soda/": {
+    "status": 200,
+    "title": "The Joy of (Baking) Soda",
+    "images_shown": 4
+   },
+   "/blog/sliced-bread/": {
+    "status": 200,
+    "title": "The Greatest Thing Since Sliced Bread",
+    "images_shown": 3
+   },
+   "/blog/desserts-benefits/": {
+    "status": 200,
+    "title": "Desserts with Benefits",
+    "images_shown": 2
+   },
+   "/gallery/": {
+    "status": 200,
+    "title": "Gallery",
+    "images_shown": 11
+   },
+   "/contact-us/": {
+    "status": 200,
+    "title": "Contact Us",
+    "images_shown": 0
+   },
+   "/about/": {
+    "status": 200,
+    "title": "About",
+    "images_shown": 1
+   }
+  }
+ }
+}
